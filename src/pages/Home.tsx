@@ -4,6 +4,7 @@ import { motion } from 'motion/react';
 import phoneImg from '../imgs/phoneimg.png';
 import auraMobile from '../projectImg/auraMobile.png';
 import flowImg from '../projectImg/flow.png';
+import luminexImg from '../projectImg/luminex.png';
 
 const fadeInUp = {
   hidden: { opacity: 0, y: 30 },
@@ -130,6 +131,23 @@ export default function Home() {
                     A dark minimalist project management workspace with an
                     executive dashboard, drag-and-drop Kanban board, monthly
                     calendar, and localStorage persistence.
+                  </p>
+                </div>
+              </Link>
+
+              <Link to="/projects" className="project-card">
+                <div className="project-image">
+                  <div className="project-image-placeholder">
+                    <img src={luminexImg} alt="LUMINEX luxury electronics store" />
+                  </div>
+                </div>
+
+                <div className="project-info">
+                  <h3 className="project-title">LUMINEX Electronics</h3>
+                  <p className="project-desc">
+                    A dark editorial electronics storefront with bento hero,
+                    filtering, live search, product details modal, wishlist,
+                    shopping bag, and demo checkout.
                   </p>
                 </div>
               </Link>

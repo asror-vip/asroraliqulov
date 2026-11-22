@@ -3,6 +3,7 @@ import { ExternalLink, Github, Search } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 import auraMobile from '../projectImg/auraMobile.png';
 import flowImg from '../projectImg/flow.png';
+import luminexImg from '../projectImg/luminex.png';
 
 
 const allProjects = [
@@ -25,6 +26,16 @@ const allProjects = [
     image: flowImg,
     live: 'https://flow-overight.netlify.app/',
     github: 'https://github.com/asror-vip/Flow',
+  },
+  {
+    id: 3,
+    title: 'LUMINEX — Luxury Electronics Store',
+    desc: 'A dark editorial electronics e-commerce storefront built with HTML5, modular Vanilla JavaScript, Tailwind CSS, and Vite. Features a luxury bento hero, category filters, live search, product details modal with finish variants, persistent wishlist & shopping bag, and a demo checkout flow.',
+    tech: ['JavaScript', 'TailwindCSS', 'HTML/CSS', 'Vite'],
+    category: 'JavaScript',
+    image: luminexImg,
+    live: 'https://asror-vip.github.io/Luminex/',
+    github: 'https://github.com/asror-vip/Luminex',
   }
 ];
 
