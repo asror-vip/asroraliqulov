@@ -2,6 +2,7 @@ import { useState, useMemo } from 'react';
 import { ExternalLink, Github, Search } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 import auraMobile from '../projectImg/auraMobile.png';
+import flowImg from '../projectImg/flow.png';
 
 
 const allProjects = [
@@ -9,11 +10,21 @@ const allProjects = [
     id: 1,
     title: 'AuraMobile',
     desc: 'AURA Mobile — Smartphone E-commerce Website. A modern, responsive smartphone website built with Next.js, React, TypeScript, and Tailwind CSS. Features include product browsing, search and filtering, product details, color selection, favorites, and an interactive checkout UI prototype.',
-    tech: ['TailwindCSS', 'TpeScript', 'AI'],
+    tech: ['TailwindCSS', 'TypeScript', 'AI'],
     category: 'TypeScript',
     image: auraMobile,
     live: 'https://auramobiles.netlify.app/',
     github: 'https://github.com/asror-vip/AuraMobile',
+  },
+  {
+    id: 2,
+    title: 'FLOW — Project Management Workspace',
+    desc: 'A dark minimalist frontend project management workspace built with modular ES6+ JavaScript, Tailwind CSS, and Vite. Features an executive dashboard, drag-and-drop Kanban board, project tracker, monthly calendar, global Cmd+K search, and client-side localStorage persistence.',
+    tech: ['JavaScript', 'TailwindCSS', 'Vite', 'HTML/CSS'],
+    category: 'JavaScript',
+    image: flowImg,
+    live: 'https://flow-overight.netlify.app/',
+    github: 'https://github.com/asror-vip/Flow',
   }
 ];
 
@@ -124,10 +135,10 @@ export default function Projects() {
                         {project.tech.map(t => <span key={t} className="tech-tag">{t}</span>)}
                       </div>
                       <div className="project-links">
-                        <a href={project.live} className="btn btn-primary" style={{ padding: '0.5rem 1rem', fontSize: '0.85rem' }}>
+                        <a href={project.live} target="_blank" rel="noopener noreferrer" className="btn btn-primary" style={{ padding: '0.5rem 1rem', fontSize: '0.85rem' }}>
                           <ExternalLink size={16} /> Live Demo
                         </a>
-                        <a href={project.github} className="btn btn-outline" style={{ padding: '0.5rem 1rem', fontSize: '0.85rem' }}>
+                        <a href={project.github} target="_blank" rel="noopener noreferrer" className="btn btn-outline" style={{ padding: '0.5rem 1rem', fontSize: '0.85rem' }}>
                           <Github size={16} /> GitHub
                         </a>
                       </div>

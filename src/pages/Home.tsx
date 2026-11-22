@@ -3,6 +3,7 @@ import { ArrowRight, Code2, LayoutTemplate, Smartphone } from 'lucide-react';
 import { motion } from 'motion/react';
 import phoneImg from '../imgs/phoneimg.png';
 import auraMobile from '../projectImg/auraMobile.png';
+import flowImg from '../projectImg/flow.png';
 
 const fadeInUp = {
   hidden: { opacity: 0, y: 30 },
@@ -112,6 +113,23 @@ export default function Home() {
                     A modern smartphone website featuring product browsing,
                     search, filtering, detailed product pages, and an
                     interactive checkout prototype.
+                  </p>
+                </div>
+              </Link>
+
+              <Link to="/projects" className="project-card">
+                <div className="project-image">
+                  <div className="project-image-placeholder">
+                    <img src={flowImg} alt="FLOW project management workspace" />
+                  </div>
+                </div>
+
+                <div className="project-info">
+                  <h3 className="project-title">FLOW Workspace</h3>
+                  <p className="project-desc">
+                    A dark minimalist project management workspace with an
+                    executive dashboard, drag-and-drop Kanban board, monthly
+                    calendar, and localStorage persistence.
                   </p>
                 </div>
               </Link>
