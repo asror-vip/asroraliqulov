@@ -4,6 +4,8 @@ import { motion, AnimatePresence } from 'motion/react';
 import auraMobile from '../projectImg/auraMobile.png';
 import flowImg from '../projectImg/flow.png';
 import luminexImg from '../projectImg/luminex.png';
+import firmusImg from '../projectImg/firmus.jpg';
+import aureliaImg from '../projectImg/aurelia.jpg';
 
 
 const allProjects = [
@@ -11,7 +13,7 @@ const allProjects = [
     id: 1,
     title: 'AuraMobile',
     desc: 'AURA Mobile — Smartphone E-commerce Website. A modern, responsive smartphone website built with Next.js, React, TypeScript, and Tailwind CSS. Features include product browsing, search and filtering, product details, color selection, favorites, and an interactive checkout UI prototype.',
-    tech: ['TailwindCSS', 'TypeScript', 'AI'],
+    tech: ['Next.js', 'React', 'TypeScript', 'TailwindCSS', 'AI'],
     category: 'TypeScript',
     image: auraMobile,
     live: 'https://auramobiles.netlify.app/',
@@ -36,6 +38,26 @@ const allProjects = [
     image: luminexImg,
     live: 'https://asror-vip.github.io/Luminex/',
     github: 'https://github.com/asror-vip/Luminex',
+  },
+  {
+    id: 4,
+    title: 'FIRMUS — AI Accounting & Business Automation SaaS',
+    desc: 'Live AI accounting and 1C reconciliation SaaS web application built with Next.js 15, React 19, TypeScript, Tailwind CSS, and Supabase. Designed to streamline accounting workflows and business automation in open beta.',
+    tech: ['Next.js', 'React', 'TypeScript', 'TailwindCSS', 'Supabase'],
+    category: 'TypeScript',
+    image: firmusImg,
+    live: 'https://firmusv1.netlify.app/',
+    github: 'https://github.com/asror-vip/FIRMUS',
+  },
+  {
+    id: 5,
+    title: 'AURELIA — Luxury Boutique Hotel & Coastal Villas',
+    desc: 'A warm architectural hospitality frontend concept built with HTML5, modular Vanilla JavaScript, Tailwind CSS, and Vite. Features an editorial hero with floating availability bar, custom date calendar, suites filtering, and a multi-night demo booking flow with localStorage persistence.',
+    tech: ['JavaScript', 'TailwindCSS', 'HTML/CSS', 'Vite'],
+    category: 'JavaScript',
+    image: aureliaImg,
+    live: 'https://asror-vip.github.io/Aurelia/',
+    github: 'https://github.com/asror-vip/Aurelia',
   }
 ];
 
@@ -102,7 +124,7 @@ export default function Projects() {
             </div>
 
             <div className="filters" style={{ marginBottom: 0 }}>
-              {['All', 'React', 'HTML/CSS', 'JavaScript'].map(f => (
+              {['All', 'React', 'Next.js', 'TypeScript', 'JavaScript', 'HTML/CSS'].map(f => (
                 <button 
                   key={f}
                   className={`filter-btn ${filter === f ? 'active' : ''}`}
@@ -137,7 +159,7 @@ export default function Projects() {
                     key={project.id}
                   >
                     <div className="project-image">
-                      <div className="project-image-placeholder"><img src={project.image} alt={project.title} /></div>
+                      <div className="project-image-placeholder"><img src={project.image} alt={project.title} loading="lazy" /></div>
                     </div>
                     <div className="project-info">
                       <h3 className="project-title">{project.title}</h3>

@@ -5,6 +5,8 @@ import phoneImg from '../imgs/phoneimg.png';
 import auraMobile from '../projectImg/auraMobile.png';
 import flowImg from '../projectImg/flow.png';
 import luminexImg from '../projectImg/luminex.png';
+import firmusImg from '../projectImg/firmus.jpg';
+import aureliaImg from '../projectImg/aurelia.jpg';
 
 const fadeInUp = {
   hidden: { opacity: 0, y: 30 },
@@ -35,7 +37,7 @@ export default function Home() {
                 Frontend Developer
               </motion.h1>
               <motion.p variants={fadeInUp} className="hero-desc">
-                Passionate about building modern, responsive, and user-friendly web interfaces using <strong>HTML, CSS, JavaScript, and Tailwind CSS</strong>. I also leverage <strong>AI tools</strong> to build faster and smarter.
+                Passionate about building modern, responsive, and user-friendly web interfaces using <strong>React, Next.js, TypeScript, JavaScript, and Tailwind CSS</strong>. I also leverage <strong>AI tools</strong> to build faster and smarter.
               </motion.p>
               <motion.div variants={fadeInUp} className="hero-actions">
                 <Link to="/projects" className="btn btn-primary">
@@ -138,7 +140,7 @@ export default function Home() {
               <Link to="/projects" className="project-card">
                 <div className="project-image">
                   <div className="project-image-placeholder">
-                    <img src={luminexImg} alt="LUMINEX luxury electronics store" />
+                    <img src={luminexImg} alt="LUMINEX luxury electronics store" loading="lazy" />
                   </div>
                 </div>
 
@@ -148,6 +150,40 @@ export default function Home() {
                     A dark editorial electronics storefront with bento hero,
                     filtering, live search, product details modal, wishlist,
                     shopping bag, and demo checkout.
+                  </p>
+                </div>
+              </Link>
+
+              <Link to="/projects" className="project-card">
+                <div className="project-image">
+                  <div className="project-image-placeholder">
+                    <img src={firmusImg} alt="FIRMUS AI accounting SaaS" loading="lazy" />
+                  </div>
+                </div>
+
+                <div className="project-info">
+                  <h3 className="project-title">FIRMUS SaaS</h3>
+                  <p className="project-desc">
+                    Live AI accounting and 1C reconciliation SaaS web app built
+                    with Next.js 15, React 19, TypeScript, Tailwind CSS, and
+                    Supabase.
+                  </p>
+                </div>
+              </Link>
+
+              <Link to="/projects" className="project-card">
+                <div className="project-image">
+                  <div className="project-image-placeholder">
+                    <img src={aureliaImg} alt="AURELIA luxury boutique hotel" loading="lazy" />
+                  </div>
+                </div>
+
+                <div className="project-info">
+                  <h3 className="project-title">AURELIA Hotel & Villas</h3>
+                  <p className="project-desc">
+                    Warm architectural hospitality frontend with floating
+                    availability bar, custom date calendar, suite filters, and
+                    multi-night demo booking.
                   </p>
                 </div>
               </Link>
