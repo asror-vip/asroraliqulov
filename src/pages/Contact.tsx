@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Mail, Github, Instagram, Globe, ArrowRight, Send, Phone, Copy, Check } from 'lucide-react';
+import { Mail, Github, Instagram, Globe, ArrowRight, Send, Phone, Copy, Check, Briefcase } from 'lucide-react';
 import { motion } from 'motion/react';
 
 const fadeInUp = {
@@ -91,10 +91,10 @@ export default function Contact() {
                   <ArrowRight size={16} />
                 </a>
                 
-                <a href="https://t.me/asror_tme" target="_blank" rel="noopener noreferrer" className="contact-link">
+                <a href="https://t.me/asror_blogss" target="_blank" rel="noopener noreferrer" className="contact-link">
                   <div className="contact-link-left">
                     <Send size={20} />
-                    <span>Telegram Profile</span>
+                    <span>Telegram Channel (@asror_blogss)</span>
                   </div>
                   <ArrowRight size={16} />
                 </a>
@@ -107,18 +107,26 @@ export default function Contact() {
                   <ArrowRight size={16} />
                 </a>
 
-                <a href="https://www.instagram.com/asror_tme/" target="_blank" rel="noopener noreferrer" className="contact-link">
+                <a href="https://www.instagram.com/asror_blogss/" target="_blank" rel="noopener noreferrer" className="contact-link">
                   <div className="contact-link-left">
                     <Instagram size={20} />
-                    <span>Instagram Profile</span>
+                    <span>Instagram (@asror_blogss)</span>
                   </div>
                   <ArrowRight size={16} />
                 </a>
 
-                <a href="https://contra.com/asror_8tbojnfq/work?r=asror_8tbojnfq" target="_blank" rel="noopener noreferrer" className="contact-link">
+                <a href="https://contra.com/asror_aliqulov" target="_blank" rel="noopener noreferrer" className="contact-link">
                   <div className="contact-link-left">
                     <Globe size={20} />
                     <span>Contra Profile</span>
+                  </div>
+                  <ArrowRight size={16} />
+                </a>
+
+                <a href="https://www.upwork.com/freelancers/~01faa822d5d28b54ef" target="_blank" rel="noopener noreferrer" className="contact-link">
+                  <div className="contact-link-left">
+                    <Briefcase size={20} />
+                    <span>Upwork Profile</span>
                   </div>
                   <ArrowRight size={16} />
                 </a>
